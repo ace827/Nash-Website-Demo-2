@@ -1,0 +1,722 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Nash Auto Services — Honest Auto Repair in Glendale, CA | Est. 1982</title>
+<meta name="description" content="Family-owned, honest auto repair in Glendale, CA since 2002. Brakes, transmissions, AC, electrical, classic American cars. Free estimates, free pickup & delivery within 3 miles. Se habla español. Call (818) 548-5700." />
+<meta name="keywords" content="auto repair Glendale, mechanic Glendale CA, brake repair Glendale, transmission repair, classic car repair, taller mecánico Glendale, Nash Auto Services" />
+<meta property="og:title" content="Nash Auto Services — Honest Auto Repair in Glendale, CA" />
+<meta property="og:description" content="Family-owned since 2002. Treat everybody like family. Free estimates and free pickup within 3 miles. Se habla español." />
+<meta property="og:type" content="business.business" />
+<meta name="robots" content="index, follow" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "AutoRepair",
+  "name": "Nash Auto Services",
+  "image": "https://nash-auto-glendale.surge.sh/og.jpg",
+  "@id": "https://nashautoservices.com",
+  "url": "https://nashautoservices.com",
+  "telephone": "+18185485700",
+  "priceRange": "$$",
+  "founder": "Mike Nashalian",
+  "foundingDate": "1982",
+  "slogan": "Try us once — we treat everybody like family.",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "913 S Glendale Ave",
+    "addressLocality": "Glendale",
+    "addressRegion": "CA",
+    "postalCode": "91205",
+    "addressCountry": "US"
+  },
+  "geo": { "@type": "GeoCoordinates", "latitude": 34.135161, "longitude": -118.251951 },
+  "areaServed": ["Glendale", "Atwater Village", "Los Feliz", "Eagle Rock", "Burbank"],
+  "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.5", "reviewCount": "54" },
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "08:00", "closes": "18:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "08:00", "closes": "15:00" }
+  ],
+  "knowsLanguage": ["en","es"],
+  "makesOffer": [
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"Brake Repair"}},
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"Transmission Repair & Rebuild"}},
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"AC & Heating Repair"}},
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"Auto Electrical Diagnostics"}},
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"Oil Change & 30/60/90K Maintenance"}},
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"Classic American Car Service"}}
+  ]
+}
+</script>
+<style>
+  :root{
+    --ink:#0C0F13;
+    --night:#14181D;
+    --night-2:#1B2027;
+    --oxblood:#8E2B22;
+    --oxblood-bright:#B23A2D;
+    --brass:#C99A3C;
+    --brass-soft:#E0B968;
+    --cream:#F1E9DA;
+    --cream-dim:#CDC6B8;
+    --steel:#969BA2;
+    --line:rgba(241,233,218,.13);
+    --line-strong:rgba(241,233,218,.24);
+    --live:#62B97C;
+    --shadow:0 24px 60px -22px rgba(0,0,0,.7);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:'Inter',system-ui,sans-serif;
+    background:var(--night);color:var(--cream);
+    line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden;
+  }
+  h1,h2,h3,.disp{font-family:'Oswald',sans-serif;font-weight:600;letter-spacing:.01em;line-height:1.04;text-transform:uppercase}
+  .mono{font-family:'JetBrains Mono',monospace}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+  .eyebrow{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.34em;text-transform:uppercase;color:var(--brass)}
+  .pinstripe{height:3px;background:linear-gradient(90deg,var(--oxblood) 0 50%,var(--brass) 50% 100%);background-size:14px 100%}
+
+  /* ---------- TOP BAR ---------- */
+  .topbar{position:sticky;top:0;z-index:60;background:rgba(12,15,19,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  .topbar .row{display:flex;align-items:center;gap:18px;height:64px}
+  .badge{display:flex;align-items:center;gap:11px}
+  .badge .mark{width:40px;height:40px;border-radius:7px;border:2px solid var(--brass);display:grid;place-items:center;background:radial-gradient(circle at 30% 25%,var(--oxblood-bright),var(--oxblood));box-shadow:inset 0 0 0 2px rgba(0,0,0,.25)}
+  .badge .mark span{font-family:'Oswald';font-weight:700;font-size:20px;color:var(--cream)}
+  .badge b{font-family:'Oswald';font-weight:600;font-size:17px;letter-spacing:.04em;text-transform:uppercase;display:block;line-height:1}
+  .badge small{font-family:'JetBrains Mono';font-size:9.5px;letter-spacing:.22em;color:var(--steel)}
+  .status{display:flex;align-items:center;gap:7px;font-family:'JetBrains Mono';font-size:11px;letter-spacing:.08em;color:var(--cream-dim)}
+  .dot{width:8px;height:8px;border-radius:50%;background:var(--live);box-shadow:0 0 0 4px rgba(98,185,124,.18)}
+  .dot.closed{background:var(--steel);box-shadow:0 0 0 4px rgba(150,155,162,.16)}
+  .spacer{flex:1}
+  .lang{display:flex;border:1px solid var(--line-strong);border-radius:999px;overflow:hidden;font-family:'JetBrains Mono';font-size:11px;letter-spacing:.1em}
+  .lang button{background:transparent;color:var(--cream-dim);border:0;padding:7px 14px;cursor:pointer;font:inherit}
+  .lang button.on{background:var(--brass);color:var(--ink);font-weight:700}
+  .callbtn{display:inline-flex;align-items:center;gap:8px;background:var(--oxblood);color:var(--cream);padding:9px 17px;border-radius:8px;font-family:'Oswald';font-weight:600;letter-spacing:.05em;text-transform:uppercase;font-size:14px;border:1px solid var(--oxblood-bright);transition:.2s}
+  .callbtn:hover{background:var(--oxblood-bright)}
+  .topbar .callbtn{display:none}
+  @media(min-width:760px){.topbar .callbtn{display:inline-flex}}
+
+  /* ---------- HERO ---------- */
+  .hero{position:relative;padding:74px 0 64px;background:
+     radial-gradient(1100px 480px at 78% -10%,rgba(142,43,34,.30),transparent 60%),
+     radial-gradient(700px 420px at 8% 110%,rgba(201,154,60,.12),transparent 60%),
+     var(--ink);
+     border-bottom:1px solid var(--line);overflow:hidden}
+  .hero::after{content:"";position:absolute;inset:0;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:46px 46px;opacity:.5;mask:radial-gradient(900px 500px at 70% 30%,#000,transparent 75%);pointer-events:none}
+  .hero .grid{position:relative;z-index:2;display:grid;gap:46px;grid-template-columns:1fr;align-items:center}
+  @media(min-width:940px){.hero .grid{grid-template-columns:1.15fr .85fr}}
+  .hero h1{font-size:clamp(40px,7vw,76px);font-weight:700}
+  .hero h1 .red{color:var(--oxblood-bright)}
+  .hero h1 .out{color:transparent;-webkit-text-stroke:1.4px var(--brass)}
+  .lede{font-size:18px;color:var(--cream-dim);max-width:520px;margin:22px 0 30px}
+  .cta-row{display:flex;flex-wrap:wrap;gap:13px}
+  .btn{display:inline-flex;align-items:center;gap:9px;padding:14px 24px;border-radius:9px;font-family:'Oswald';font-weight:600;text-transform:uppercase;letter-spacing:.05em;font-size:15px;cursor:pointer;border:1px solid transparent;transition:.2s}
+  .btn-primary{background:var(--oxblood);color:var(--cream);border-color:var(--oxblood-bright)}
+  .btn-primary:hover{background:var(--oxblood-bright);transform:translateY(-1px)}
+  .btn-ghost{background:transparent;color:var(--cream);border-color:var(--line-strong)}
+  .btn-ghost:hover{border-color:var(--brass);color:var(--brass-soft)}
+  .trust{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:34px;padding-top:24px;border-top:1px solid var(--line)}
+  .trust div{display:flex;flex-direction:column}
+  .trust b{font-family:'Oswald';font-size:24px;color:var(--brass-soft);line-height:1}
+  .trust small{font-family:'JetBrains Mono';font-size:10px;letter-spacing:.12em;color:var(--steel);text-transform:uppercase;margin-top:5px}
+
+  /* ---------- GAUGE SIGNATURE ---------- */
+  .gauge-card{background:linear-gradient(180deg,var(--night-2),var(--night));border:1px solid var(--line-strong);border-radius:18px;padding:26px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+  .gauge-card .pinstripe{position:absolute;left:0;right:0;top:0}
+  .gauge-card h3{font-size:14px;color:var(--cream);letter-spacing:.06em;margin-bottom:4px}
+  .gauge-card .sub{font-family:'JetBrains Mono';font-size:10.5px;color:var(--steel);letter-spacing:.1em;text-transform:uppercase;margin-bottom:14px}
+  .dial-wrap{position:relative;width:230px;height:148px;margin:6px auto 8px}
+  .needle{transform-origin:115px 130px;transition:transform 1.1s cubic-bezier(.34,1.4,.5,1)}
+  .readout{text-align:center}
+  .readout .big{font-family:'Oswald';font-weight:700;font-size:40px;color:var(--brass-soft);line-height:1}
+  .readout .lbl{font-family:'JetBrains Mono';font-size:10px;letter-spacing:.14em;color:var(--steel);text-transform:uppercase}
+  .gauge-foot{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}
+  .gauge-foot div{background:rgba(0,0,0,.28);border:1px solid var(--line);border-radius:9px;padding:10px 12px}
+  .gauge-foot b{font-family:'Oswald';font-size:19px;display:block;color:var(--cream)}
+  .gauge-foot small{font-family:'JetBrains Mono';font-size:9px;letter-spacing:.1em;color:var(--steel);text-transform:uppercase}
+
+  /* ---------- SECTION SHELL ---------- */
+  section{padding:80px 0}
+  .sec-head{max-width:680px;margin-bottom:46px}
+  .sec-head h2{font-size:clamp(30px,4.6vw,46px);margin:12px 0 14px}
+  .sec-head p{color:var(--cream-dim);font-size:16.5px}
+  .alt{background:var(--ink)}
+
+  /* ---------- RECEPTIONIST CONSOLE ---------- */
+  .console{display:grid;gap:0;grid-template-columns:1fr;border:1px solid var(--line-strong);border-radius:18px;overflow:hidden;box-shadow:var(--shadow);background:var(--night-2)}
+  @media(min-width:900px){.console{grid-template-columns:.92fr 1.08fr}}
+  .console-info{padding:34px 32px;background:linear-gradient(160deg,var(--oxblood),#5e1d17);position:relative}
+  .console-info::after{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(0,0,0,.16) 1px,transparent 1px);background-size:13px 13px;opacity:.5}
+  .console-info .inner{position:relative;z-index:2}
+  .console-info .eyebrow{color:var(--brass-soft)}
+  .console-info h3{font-size:30px;margin:12px 0 12px;color:var(--cream)}
+  .console-info p{color:rgba(241,233,218,.86);font-size:15px;margin-bottom:18px}
+  .feat{display:flex;gap:11px;align-items:flex-start;margin-bottom:13px;font-size:14px;color:rgba(241,233,218,.92)}
+  .feat svg{flex:none;margin-top:3px}
+  .chat{display:flex;flex-direction:column;height:520px;background:var(--ink)}
+  .chat-top{display:flex;align-items:center;gap:11px;padding:15px 20px;border-bottom:1px solid var(--line);background:var(--night)}
+  .ava{width:38px;height:38px;border-radius:50%;background:radial-gradient(circle at 30% 30%,var(--brass-soft),var(--brass));display:grid;place-items:center;font-family:'Oswald';font-weight:700;color:var(--ink);font-size:16px}
+  .chat-top b{font-family:'Oswald';font-size:15px;letter-spacing:.04em;text-transform:uppercase}
+  .chat-top .live{font-family:'JetBrains Mono';font-size:10px;letter-spacing:.08em;color:var(--live);display:flex;align-items:center;gap:6px}
+  .msgs{flex:1;overflow-y:auto;padding:20px;display:flex;flex-direction:column;gap:12px;scroll-behavior:smooth}
+  .msgs::-webkit-scrollbar{width:7px}.msgs::-webkit-scrollbar-thumb{background:var(--line-strong);border-radius:8px}
+  .bub{max-width:84%;padding:11px 14px;border-radius:14px;font-size:14.5px;line-height:1.5;animation:pop .3s ease}
+  @keyframes pop{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+  .bub.bot{align-self:flex-start;background:var(--night-2);border:1px solid var(--line);border-bottom-left-radius:4px}
+  .bub.me{align-self:flex-end;background:var(--oxblood);color:var(--cream);border-bottom-right-radius:4px}
+  .bub.sys{align-self:center;font-family:'JetBrains Mono';font-size:10px;letter-spacing:.1em;color:var(--steel);text-transform:uppercase;background:transparent;border:1px dashed var(--line)}
+  .typing span{display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--steel);margin:0 1px;animation:blink 1.2s infinite}
+  .typing span:nth-child(2){animation-delay:.2s}.typing span:nth-child(3){animation-delay:.4s}
+  @keyframes blink{0%,60%,100%{opacity:.25}30%{opacity:1}}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;padding:0 20px 12px}
+  .chip{background:rgba(201,154,60,.1);border:1px solid var(--line-strong);color:var(--brass-soft);padding:8px 13px;border-radius:999px;font-size:12.5px;font-family:'JetBrains Mono';letter-spacing:.03em;cursor:pointer;transition:.18s}
+  .chip:hover{background:var(--brass);color:var(--ink);border-color:var(--brass)}
+  .chat-in{display:flex;gap:8px;padding:14px 16px;border-top:1px solid var(--line);background:var(--night)}
+  .chat-in input{flex:1;background:var(--ink);border:1px solid var(--line-strong);border-radius:9px;padding:11px 14px;color:var(--cream);font:inherit;font-size:14px;outline:none}
+  .chat-in input:focus{border-color:var(--brass)}
+  .chat-in button{background:var(--brass);border:0;color:var(--ink);width:44px;border-radius:9px;cursor:pointer;display:grid;place-items:center}
+
+  /* ---------- SERVICES ---------- */
+  .svc-grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(255px,1fr))}
+  .svc{background:var(--night-2);border:1px solid var(--line);border-radius:14px;padding:24px;transition:.2s;position:relative;overflow:hidden}
+  .svc:hover{border-color:var(--brass);transform:translateY(-3px)}
+  .svc .ic{width:46px;height:46px;border-radius:10px;background:rgba(142,43,34,.16);border:1px solid var(--line-strong);display:grid;place-items:center;margin-bottom:15px;color:var(--brass-soft)}
+  .svc h3{font-size:18px;margin-bottom:7px}
+  .svc p{font-size:14px;color:var(--cream-dim)}
+
+  /* ---------- HERITAGE ---------- */
+  .heritage{display:grid;gap:40px;grid-template-columns:1fr;align-items:center}
+  @media(min-width:900px){.heritage{grid-template-columns:1fr 1fr}}
+  .why-list{display:flex;flex-direction:column;gap:2px}
+  .why{display:flex;gap:16px;padding:18px 0;border-bottom:1px solid var(--line)}
+  .why .n{font-family:'JetBrains Mono';font-size:12px;color:var(--brass);padding-top:4px}
+  .why b{font-family:'Oswald';font-size:18px;text-transform:uppercase;letter-spacing:.03em;display:block;margin-bottom:3px}
+  .why p{font-size:14px;color:var(--cream-dim)}
+  .quote-card{background:linear-gradient(165deg,var(--night-2),var(--ink));border:1px solid var(--line-strong);border-left:4px solid var(--oxblood);border-radius:16px;padding:34px;box-shadow:var(--shadow)}
+  .quote-card .q{font-family:'Oswald';font-weight:500;font-size:25px;line-height:1.25;text-transform:none;color:var(--cream)}
+  .quote-card .who{margin-top:20px;font-family:'JetBrains Mono';font-size:11px;letter-spacing:.1em;color:var(--brass-soft);text-transform:uppercase}
+
+  /* ---------- BOOKING ---------- */
+  .booker{background:var(--night-2);border:1px solid var(--line-strong);border-radius:18px;padding:32px;box-shadow:var(--shadow);max-width:760px;margin:0 auto}
+  .field{margin-bottom:18px}
+  .field label{display:block;font-family:'JetBrains Mono';font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--steel);margin-bottom:8px}
+  .field select,.field input{width:100%;background:var(--ink);border:1px solid var(--line-strong);border-radius:9px;padding:13px 14px;color:var(--cream);font:inherit;font-size:14.5px;outline:none}
+  .field select:focus,.field input:focus{border-color:var(--brass)}
+  .two{display:grid;gap:16px;grid-template-columns:1fr}
+  @media(min-width:560px){.two{grid-template-columns:1fr 1fr}}
+  .slots{display:grid;grid-template-columns:repeat(auto-fill,minmax(86px,1fr));gap:9px}
+  .slot{background:var(--ink);border:1px solid var(--line-strong);border-radius:8px;padding:11px 6px;text-align:center;font-family:'JetBrains Mono';font-size:13px;cursor:pointer;transition:.15s;color:var(--cream-dim)}
+  .slot:hover{border-color:var(--brass)}
+  .slot.sel{background:var(--oxblood);color:var(--cream);border-color:var(--oxblood-bright)}
+  .booked{text-align:center;padding:34px 10px}
+  .booked .check{width:64px;height:64px;border-radius:50%;background:rgba(98,185,124,.14);border:1px solid var(--live);display:grid;place-items:center;margin:0 auto 18px}
+  .booked h3{font-size:26px;color:var(--cream);margin-bottom:8px}
+  .booked p{color:var(--cream-dim);max-width:420px;margin:0 auto}
+
+  /* ---------- REVIEWS ---------- */
+  .rev-grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}
+  .rev{background:var(--night-2);border:1px solid var(--line);border-radius:14px;padding:24px}
+  .stars{color:var(--brass-soft);letter-spacing:3px;font-size:15px;margin-bottom:12px}
+  .rev p{font-size:14.5px;color:var(--cream);margin-bottom:14px}
+  .rev .who{font-family:'JetBrains Mono';font-size:11px;letter-spacing:.06em;color:var(--steel);text-transform:uppercase}
+
+  /* ---------- FOOTER ---------- */
+  footer{background:var(--ink);border-top:1px solid var(--line);padding:62px 0 30px}
+  .foot-grid{display:grid;gap:36px;grid-template-columns:1fr;margin-bottom:40px}
+  @media(min-width:760px){.foot-grid{grid-template-columns:1.4fr 1fr 1fr}}
+  .foot h4{font-family:'Oswald';font-size:14px;letter-spacing:.08em;text-transform:uppercase;color:var(--brass-soft);margin-bottom:16px}
+  .foot p,.foot a{font-size:14px;color:var(--cream-dim);display:block;margin-bottom:9px}
+  .foot a:hover{color:var(--brass-soft)}
+  .colophon{border-top:1px solid var(--line);padding-top:24px;display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between;align-items:center}
+  .colophon small{font-family:'JetBrains Mono';font-size:11px;color:var(--steel);letter-spacing:.05em}
+  .orbit{display:inline-flex;align-items:center;gap:8px;font-family:'JetBrains Mono';font-size:11px;letter-spacing:.08em;color:var(--steel);border:1px solid var(--line);border-radius:999px;padding:7px 14px}
+  .orbit b{color:var(--brass-soft)}
+
+  .hide{display:none!important}
+</style>
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+  <div class="wrap row">
+    <a href="#top" class="badge">
+      <span class="mark"><span>N</span></span>
+      <span><b>Nash Auto Services</b><small data-en="GLENDALE, CA · EST. 1982" data-es="GLENDALE, CA · DESDE 1982">GLENDALE, CA · EST. 1982</small></span>
+    </a>
+    <span class="status"><span class="dot" id="statusDot"></span><span id="statusTxt">—</span></span>
+    <span class="spacer"></span>
+    <div class="lang" id="langToggle">
+      <button data-l="en" class="on">EN</button>
+      <button data-l="es">ES</button>
+    </div>
+    <a href="tel:+18185485700" class="callbtn">☎ (818) 548-5700</a>
+  </div>
+</div>
+
+<!-- HERO -->
+<header class="hero" id="top">
+  <div class="wrap grid">
+    <div>
+      <span class="eyebrow" data-en="HONEST REPAIR SINCE 1982 · SE HABLA ESPAÑOL" data-es="REPARACIÓN HONESTA DESDE 1982 · WE SPEAK ENGLISH">HONEST REPAIR SINCE 1982 · SE HABLA ESPAÑOL</span>
+      <h1 data-en='We fix the car. <span class="red">Mike fixes it right.</span>' data-es='Arreglamos el carro. <span class="red">Mike lo hace bien.</span>'>We fix the car. <span class="red">Mike fixes it right.</span></h1>
+      <p class="lede" data-en="Family-owned in Glendale since 2002 — domestic, foreign, and the classic American iron nobody else wants to touch. Free estimate before any work. We treat everybody like family." data-es="Negocio familiar en Glendale desde 2002 — nacionales, importados y los clásicos americanos que nadie más quiere tocar. Estimado gratis antes de cualquier trabajo. Tratamos a todos como familia.">Family-owned in Glendale since 2002 — domestic, foreign, and the classic American iron nobody else wants to touch. Free estimate before any work. We treat everybody like family.</p>
+      <div class="cta-row">
+        <a href="#book" class="btn btn-primary" data-en="Book a visit" data-es="Reservar una cita">Book a visit</a>
+        <a href="#desk" class="btn btn-ghost" data-en="Ask Nora (24/7)" data-es="Pregúntale a Nora (24/7)">Ask Nora (24/7)</a>
+      </div>
+      <div class="trust">
+        <div><b>4.5★</b><small data-en="54 Google reviews" data-es="54 reseñas Google">54 Google reviews</small></div>
+        <div><b>3&nbsp;mi</b><small data-en="Free pickup & delivery" data-es="Recogida y entrega gratis">Free pickup & delivery</small></div>
+        <div><b>3yr</b><small data-en="100k engine/trans warranty" data-es="Garantía motor/trans 100k">100k engine/trans warranty</small></div>
+        <div><b>1 day</b><small data-en="Most jobs, same-day" data-es="Mayoría, mismo día">Most jobs, same-day</small></div>
+      </div>
+    </div>
+
+    <!-- GAUGE SIGNATURE -->
+    <div class="gauge-card">
+      <div class="pinstripe"></div>
+      <h3 data-en="Missed-Call Recovery" data-es="Recuperación de llamadas">Missed-Call Recovery</h3>
+      <div class="sub" data-en="// while Mike is under the hood" data-es="// mientras Mike está bajo el capó">// while Mike is under the hood</div>
+      <div class="dial-wrap">
+        <svg viewBox="0 0 230 152" width="230" height="152" aria-hidden="true">
+          <defs>
+            <linearGradient id="arc" x1="0" x2="1">
+              <stop offset="0" stop-color="#8E2B22"/><stop offset=".55" stop-color="#C99A3C"/><stop offset="1" stop-color="#62B97C"/>
+            </linearGradient>
+          </defs>
+          <path d="M20 130 A95 95 0 0 1 210 130" fill="none" stroke="rgba(241,233,218,.1)" stroke-width="14" stroke-linecap="round"/>
+          <path d="M20 130 A95 95 0 0 1 210 130" fill="none" stroke="url(#arc)" stroke-width="14" stroke-linecap="round" stroke-dasharray="298" stroke-dashoffset="80"/>
+          <g class="needle" id="needle">
+            <line x1="115" y1="130" x2="115" y2="52" stroke="#F1E9DA" stroke-width="3.4" stroke-linecap="round"/>
+            <circle cx="115" cy="130" r="8" fill="#C99A3C" stroke="#0C0F13" stroke-width="2"/>
+          </g>
+        </svg>
+      </div>
+      <div class="readout">
+        <div class="big" id="recoverNum">$0</div>
+        <div class="lbl" data-en="recovered / month (est.)" data-es="recuperado / mes (est.)">recovered / month (est.)</div>
+      </div>
+      <div class="gauge-foot">
+        <div><b id="callsNum">0</b><small data-en="after-hours calls" data-es="llamadas fuera de horario">after-hours calls</small></div>
+        <div><b id="bookNum">0</b><small data-en="booked by Nora" data-es="reservadas por Nora">booked by Nora</small></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- AI RECEPTIONIST -->
+<section id="desk">
+  <div class="wrap">
+    <div class="console">
+      <div class="console-info">
+        <div class="inner">
+          <span class="eyebrow">// IRIDIUM · AI RECEPTIONIST</span>
+          <h3 data-en="Meet Nora — Nash's bilingual front desk" data-es="Conoce a Nora — la recepción bilingüe de Nash">Meet Nora — Nash's bilingual front desk</h3>
+          <p data-en="When Mike's under a car, the phone still rings. Nora answers every call — English or Spanish — takes the year/make/model, the symptom, and books the visit. No call goes to voicemail. No customer goes to the shop down the street." data-es="Cuando Mike está debajo de un carro, el teléfono sigue sonando. Nora contesta cada llamada — inglés o español — toma año/marca/modelo, la falla, y agenda la cita. Ninguna llamada va al buzón. Ningún cliente se va al taller de enfrente.">When Mike's under a car, the phone still rings. Nora answers every call — English or Spanish — takes the year/make/model, the symptom, and books the visit. No call goes to voicemail. No customer goes to the shop down the street.</p>
+          <div class="feat"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#E0B968" stroke-width="2.2"><path d="M20 6 9 17l-5-5"/></svg><span data-en="Natively bilingual — switches mid-sentence" data-es="Bilingüe nativo — cambia a mitad de frase">Natively bilingual — switches mid-sentence</span></div>
+          <div class="feat"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#E0B968" stroke-width="2.2"><path d="M20 6 9 17l-5-5"/></svg><span data-en="Safety-aware: flags brakes / steering / smoke for tow" data-es="Atenta a seguridad: frenos / dirección / humo → grúa">Safety-aware: flags brakes / steering / smoke for tow</span></div>
+          <div class="feat"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#E0B968" stroke-width="2.2"><path d="M20 6 9 17l-5-5"/></svg><span data-en="Never quotes a fake price — estimate after inspection" data-es="Nunca da precio falso — estimado tras inspección">Never quotes a fake price — estimate after inspection</span></div>
+          <div class="feat"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#E0B968" stroke-width="2.2"><path d="M20 6 9 17l-5-5"/></svg><span data-en="Writes the lead straight to your phone + calendar" data-es="Envía el contacto directo a tu teléfono + calendario">Writes the lead straight to your phone + calendar</span></div>
+        </div>
+      </div>
+
+      <div class="chat">
+        <div class="chat-top">
+          <span class="ava">N</span>
+          <div style="flex:1"><b>Nora</b><div class="live"><span class="dot" style="width:7px;height:7px"></span><span data-en="Online · replying in seconds" data-es="En línea · responde en segundos">Online · replying in seconds</span></div></div>
+        </div>
+        <div class="msgs" id="msgs"></div>
+        <div class="chips" id="chips"></div>
+        <div class="chat-in">
+          <input id="chatInput" autocomplete="off" />
+          <button id="sendBtn" aria-label="send"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0C0F13" stroke-width="2.4"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg></button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="alt" id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow" data-en="// UNDER THE HOOD" data-es="// BAJO EL CAPÓ">// UNDER THE HOOD</span>
+      <h2 data-en="Everything but the dealership markup" data-es="Todo, menos el sobreprecio de la agencia">Everything but the dealership markup</h2>
+      <p data-en="Domestic and foreign, daily drivers to classic American cars. Free diagnostic with service, and we show you the old part that came off." data-es="Nacionales e importados, del carro diario al clásico americano. Diagnóstico gratis con el servicio, y te mostramos la pieza vieja que salió.">Domestic and foreign, daily drivers to classic American cars. Free diagnostic with service, and we show you the old part that came off.</p>
+    </div>
+    <div class="svc-grid" id="svcGrid"></div>
+  </div>
+</section>
+
+<!-- HERITAGE / WHY -->
+<section id="why">
+  <div class="wrap heritage">
+    <div>
+      <div class="sec-head" style="margin-bottom:26px">
+        <span class="eyebrow" data-en="// 40 YEARS, ONE HANDSHAKE" data-es="// 40 AÑOS, UN APRETÓN DE MANOS">// 40 YEARS, ONE HANDSHAKE</span>
+        <h2 data-en="Why drivers stay with Mike" data-es="Por qué los clientes se quedan con Mike">Why drivers stay with Mike</h2>
+      </div>
+      <div class="why-list" id="whyList"></div>
+    </div>
+    <div class="quote-card">
+      <div class="q" data-en="“He shows me the old part every time, tells me the price before he touches anything, and gets me out the same day. This is my shop now.”" data-es="«Cada vez me enseña la pieza vieja, me dice el precio antes de tocar nada, y me lo entrega el mismo día. Este es mi taller ahora.»">“He shows me the old part every time, tells me the price before he touches anything, and gets me out the same day. This is my shop now.”</div>
+      <div class="who" data-en="— Longtime Nash customer · Google review" data-es="— Cliente de años de Nash · reseña Google">— Longtime Nash customer · Google review</div>
+    </div>
+  </div>
+</section>
+
+<!-- BOOKING -->
+<section class="alt" id="book">
+  <div class="wrap">
+    <div class="sec-head" style="text-align:center;margin:0 auto 40px">
+      <span class="eyebrow" data-en="// IRIDIUM · ONLINE BOOKING" data-es="// IRIDIUM · RESERVA EN LÍNEA">// IRIDIUM · ONLINE BOOKING</span>
+      <h2 data-en="Reserve a bay in 20 seconds" data-es="Reserva un espacio en 20 segundos">Reserve a bay in 20 seconds</h2>
+      <p data-en="Pick what's wrong, choose a day, and Mike sees it on his schedule. No phone tag." data-es="Elige la falla, escoge un día, y Mike lo ve en su agenda. Sin llamadas perdidas.">Pick what's wrong, choose a day, and Mike sees it on his schedule. No phone tag.</p>
+    </div>
+    <div class="booker" id="booker">
+      <div id="bookForm">
+        <div class="two">
+          <div class="field">
+            <label data-en="Service needed" data-es="Servicio">Service needed</label>
+            <select id="bkSvc"></select>
+          </div>
+          <div class="field">
+            <label data-en="Vehicle (year / make / model)" data-es="Vehículo (año / marca / modelo)">Vehicle (year / make / model)</label>
+            <input id="bkVeh" placeholder="2014 Toyota Camry" />
+          </div>
+        </div>
+        <div class="field">
+          <label data-en="Pick a day" data-es="Elige un día">Pick a day</label>
+          <div class="slots" id="daySlots"></div>
+        </div>
+        <div class="field">
+          <label data-en="Pick a time" data-es="Elige una hora">Pick a time</label>
+          <div class="slots" id="timeSlots"></div>
+        </div>
+        <div class="two">
+          <div class="field"><label data-en="Your name" data-es="Tu nombre">Your name</label><input id="bkName" /></div>
+          <div class="field"><label data-en="Mobile number" data-es="Número celular">Mobile number</label><input id="bkPhone" placeholder="(818) 555-0142" /></div>
+        </div>
+        <button class="btn btn-primary" id="bkSubmit" style="width:100%;justify-content:center" data-en="Confirm appointment" data-es="Confirmar cita">Confirm appointment</button>
+      </div>
+      <div class="booked hide" id="bookDone">
+        <div class="check"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#62B97C" stroke-width="2.6"><path d="M20 6 9 17l-5-5"/></svg></div>
+        <h3 data-en="You're on the schedule" data-es="Estás en la agenda">You're on the schedule</h3>
+        <p id="bookMsg"></p>
+        <button class="btn btn-ghost" id="bkReset" style="margin-top:22px" data-en="Book another" data-es="Reservar otra">Book another</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section id="reviews">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow" data-en="// 4.5★ ON GOOGLE" data-es="// 4.5★ EN GOOGLE">// 4.5★ ON GOOGLE</span>
+      <h2 data-en="The neighborhood's honest mechanic" data-es="El mecánico honesto del vecindario">The neighborhood's honest mechanic</h2>
+    </div>
+    <div class="rev-grid" id="revGrid"></div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot">
+        <div class="badge" style="margin-bottom:16px">
+          <span class="mark"><span>N</span></span>
+          <span><b>Nash Auto Services</b><small style="font-family:'JetBrains Mono';font-size:9.5px;letter-spacing:.2em;color:var(--steel)">SINCE 1982</small></span>
+        </div>
+        <p data-en="Family-owned, honest auto repair in Glendale. Domestic, foreign & classic American cars. Try us once — you'll appreciate the difference." data-es="Reparación honesta y familiar en Glendale. Nacionales, importados y clásicos americanos. Pruébanos una vez — notarás la diferencia.">Family-owned, honest auto repair in Glendale. Domestic, foreign & classic American cars. Try us once — you'll appreciate the difference.</p>
+      </div>
+      <div class="foot">
+        <h4 data-en="Visit / Call" data-es="Visita / Llama">Visit / Call</h4>
+        <a href="https://maps.google.com/?q=913+S+Glendale+Ave+Glendale+CA+91205" target="_blank">913 S Glendale Ave<br>Glendale, CA 91205</a>
+        <a href="tel:+18185485700">(818) 548-5700</a>
+        <a href="https://nashautoservices.com" target="_blank">nashautoservices.com</a>
+      </div>
+      <div class="foot">
+        <h4 data-en="Hours" data-es="Horario">Hours</h4>
+        <p data-en="Mon–Fri · 8:00 AM – 6:00 PM" data-es="Lun–Vie · 8:00 AM – 6:00 PM">Mon–Fri · 8:00 AM – 6:00 PM</p>
+        <p data-en="Saturday · 8:00 AM – 3:00 PM" data-es="Sábado · 8:00 AM – 3:00 PM">Saturday · 8:00 AM – 3:00 PM</p>
+        <p data-en="Sunday · Closed" data-es="Domingo · Cerrado">Sunday · Closed</p>
+        <p style="color:var(--brass-soft)" data-en="Nora answers 24/7" data-es="Nora contesta 24/7">Nora answers 24/7</p>
+      </div>
+    </div>
+    <div class="colophon">
+      <small>© <span id="yr"></span> Nash Auto Services · Glendale, CA</small>
+      <span class="orbit">⬡ <span data-en="Iridium build by" data-es="Construcción Iridium por">Iridium build by</span> <b>Orbit AI Automation</b></span>
+    </div>
+  </div>
+</footer>
+
+<script>
+/* ============== STATE ============== */
+let LANG = 'en';
+const T = {
+  en:{
+    greet:"Thanks for calling Nash Auto Services — this is Nora. Are we helping with a repair, a quote, or booking a visit?",
+    chips_start:["Something's wrong","Get a quote","Book a visit","Hours & location"],
+    askVehicle:"Got it. What's the year, make and model? (e.g. 2012 Honda Accord)",
+    askSymptom:"Thanks! And what's it doing — what brought you in?",
+    safety:"⚠️ That can be a safety issue — please don't drive it. We offer free towing within 3 miles for major repairs. I'll flag this as urgent for Mike. What's your year/make/model?",
+    askMileage:"Understood. Roughly how many miles on it?",
+    noQuote:"I can't give an exact price over the phone — Mike does a free diagnostic and you'll get a written estimate before any work. Want me to book you in so he can take a look?",
+    chips_book:["Yes, book me in","What are your hours?"],
+    askName:"Perfect. What's your name and the best mobile number to text the confirmation?",
+    hours:"We're open Mon–Fri 8–6 and Saturday 8–3 (closed Sunday). We're at 913 S Glendale Ave. Want me to set up a visit?",
+    chips_hours:["Book a visit","Something's wrong"],
+    done:(n,v)=>`You're all set${n?', '+n:''}! I've logged ${v||'your vehicle'} and Mike will see it on his schedule. You'll get a text confirmation shortly. Anything else?`,
+    chips_done:["That's all, thanks","Book another"],
+    bye:"Glad to help — drive safe, and we'll see you at the shop! 👋",
+    fallback:"I can help you book a visit, get a free estimate set up, or give you our hours. What works best?"
+  },
+  es:{
+    greet:"Gracias por llamar a Nash Auto Services — habla Nora. ¿Le ayudamos con una reparación, una cotización o agendar una cita?",
+    chips_start:["Algo anda mal","Quiero cotización","Agendar cita","Horario y ubicación"],
+    askVehicle:"Perfecto. ¿Cuál es el año, marca y modelo? (ej. 2012 Honda Accord)",
+    askSymptom:"¡Gracias! ¿Qué está haciendo el carro — qué lo trae por aquí?",
+    safety:"⚠️ Eso puede ser un tema de seguridad — por favor no lo maneje. Ofrecemos grúa gratis dentro de 3 millas para reparaciones mayores. Lo marco como urgente para Mike. ¿Cuál es su año/marca/modelo?",
+    askMileage:"Entendido. ¿Más o menos cuántas millas tiene?",
+    noQuote:"No puedo dar un precio exacto por teléfono — Mike hace un diagnóstico gratis y usted recibe un estimado por escrito antes de cualquier trabajo. ¿Le agendo para que lo revise?",
+    chips_book:["Sí, agéndeme","¿Cuál es su horario?"],
+    askName:"Excelente. ¿Cuál es su nombre y el mejor número celular para enviarle la confirmación?",
+    hours:"Abrimos Lun–Vie 8–6 y Sábado 8–3 (Domingo cerrado). Estamos en 913 S Glendale Ave. ¿Le agendo una visita?",
+    chips_hours:["Agendar cita","Algo anda mal"],
+    done:(n,v)=>`¡Listo${n?', '+n:''}! Registré ${v||'su vehículo'} y Mike lo verá en su agenda. Recibirá una confirmación por mensaje en breve. ¿Algo más?`,
+    chips_done:["Eso es todo, gracias","Reservar otra"],
+    bye:"¡Con gusto — maneje con cuidado y nos vemos en el taller! 👋",
+    fallback:"Le puedo agendar una visita, preparar un estimado gratis, o darle nuestro horario. ¿Qué prefiere?"
+  }
+};
+
+const SERVICES = [
+  {en:["Brakes & Safety","Pads, rotors, lines, ABS. We don't sell brakes you don't need."],es:["Frenos y seguridad","Pastillas, discos, líneas, ABS. No vendemos frenos que no necesita."],
+   p:'M9 12 2.5 12M21.5 12 15 12M12 2.5v3M12 18.5v3'},
+  {en:["Transmission","Service, repair & rebuilds — backed by a 3yr / 100k warranty."],es:["Transmisión","Servicio, reparación y reconstrucción — garantía 3 años / 100k."],
+   p:'M5 8h14M5 12h14M5 16h14M9 4v16'},
+  {en:["AC & Heating","Climate control diagnosed and fixed before the next heatwave."],es:["A/C y calefacción","Diagnóstico y reparación antes de la próxima ola de calor."],
+   p:'M12 3v18M3 12h18M6 6l12 12M18 6 6 18'},
+  {en:["Auto Electrical","Alternators, starters, batteries, power windows, wiring gremlins."],es:["Eléctrico","Alternadores, marchas, baterías, vidrios eléctricos, cableado."],
+   p:'M13 2 4 14h6l-1 8 9-12h-6z'},
+  {en:["Oil & 30/60/90K","Oil changes and milestone maintenance with a free reminder."],es:["Aceite y 30/60/90K","Cambios de aceite y mantenimiento programado con recordatorio."],
+   p:'M3 12a9 9 0 1 0 18 0 9 9 0 0 0-18 0M12 7v5l3 2'},
+  {en:["Classic American Cars","Older domestic iron is our specialty — restoration and rebuilds."],es:["Clásicos americanos","Los americanos antiguos son nuestra especialidad — restauración."],
+   p:'M5 13l2-5a3 3 0 0 1 3-2h4a3 3 0 0 1 3 2l2 5M5 13h14v4H5zM7 17v2M17 17v2'}
+];
+
+const WHY = [
+  {en:["Free estimate, every time","You see a written price before a single bolt is touched. No surprises on the invoice."],es:["Estimado gratis, siempre","Ve un precio por escrito antes de tocar un tornillo. Sin sorpresas en la factura."]},
+  {en:["We show you the old part","Mike hands you what came off the car. Proof of what you paid for."],es:["Le mostramos la pieza vieja","Mike le entrega lo que salió del carro. Prueba de lo que pagó."]},
+  {en:["Free pickup & delivery (3 mi)","Get your car serviced while you're at work — we come to you."],es:["Recogida y entrega gratis (3 mi)","Atendemos su carro mientras trabaja — vamos a usted."]},
+  {en:["Most jobs, same day","One-day turnaround on the majority of repairs. You're not stranded."],es:["Mayoría, el mismo día","La mayoría de reparaciones en un día. No se queda a pie."]},
+  {en:["Domestic & foreign","Acura to Volvo, Honda to Mercedes — and the classics nobody else takes."],es:["Nacionales e importados","De Acura a Volvo, de Honda a Mercedes — y los clásicos que nadie más toma."]}
+];
+
+const REVIEWS = [
+  {st:5,en:"Eight years with Mike. Fair pricing every time and he always takes care of me.",es:"Ocho años con Mike. Precio justo siempre y siempre me cuida.",who:"David R."},
+  {st:5,en:"Flat tire down the street — he came right over to help. Kind, professional, fast.",es:"Llanta ponchada a la vuelta — vino enseguida a ayudar. Amable, profesional, rápido.",who:"Maria G."},
+  {st:5,en:"Burned-out headlight swapped in under 15 minutes, cheap price. In and out.",es:"Cambió el faro fundido en menos de 15 minutos, barato. Entré y salí.",who:"James T."},
+  {st:5,en:"Engine, battery and transmission all done at a reasonable price. Very thorough.",es:"Motor, batería y transmisión a precio razonable. Muy minucioso.",who:"Carlos M."},
+  {st:5,en:"Honest work and good communication. He's my go-to shop now.",es:"Trabajo honesto y buena comunicación. Ahora es mi taller de confianza.",who:"Ana L."},
+  {st:4,en:"Took my older car here after three shops couldn't figure it out. Mike found it.",es:"Traje mi carro viejo aquí después de tres talleres. Mike encontró el problema.",who:"Robert S."}
+];
+
+const SAFETY_WORDS = /brake|brakes|steering|smoke|smoking|overheat|grinding|burning|fire|leak.*(brake|fuel)|freno|frenos|direcci|humo|sobrecalent|quema|fuego/i;
+const ES_WORDS = /\b(hola|gracias|carro|coche|cita|necesito|cuánto|cuanto|precio|frenos|aceite|problema|ayuda|reparar|arreglar|quiero|días|hora|cambio|motor|llanta|sí|si|por favor|buenas|tengo)\b/i;
+
+/* ============== I18N SWAP ============== */
+function applyLang(){
+  document.querySelectorAll('[data-en]').forEach(el=>{
+    const v = el.getAttribute('data-'+LANG);
+    if(v!=null) el.innerHTML = v;
+  });
+  document.querySelectorAll('#langToggle button').forEach(b=>b.classList.toggle('on', b.dataset.l===LANG));
+  renderServices(); renderWhy(); renderReviews(); buildBooking();
+}
+document.getElementById('langToggle').addEventListener('click',e=>{
+  const b=e.target.closest('button'); if(!b) return;
+  LANG=b.dataset.l; applyLang();
+});
+
+/* ============== STATUS (open/closed, LA time) ============== */
+function updateStatus(){
+  const now = new Date(new Date().toLocaleString('en-US',{timeZone:'America/Los_Angeles'}));
+  const d=now.getDay(), h=now.getHours()+now.getMinutes()/60;
+  let open=false;
+  if(d>=1&&d<=5) open = h>=8&&h<18;
+  else if(d===6) open = h>=8&&h<15;
+  const dot=document.getElementById('statusDot'), txt=document.getElementById('statusTxt');
+  if(open){dot.className='dot';txt.textContent=LANG==='es'?'Abierto ahora':'Open now';}
+  else{dot.className='dot closed';txt.textContent=LANG==='es'?'Nora contesta 24/7':'Nora answers 24/7';}
+}
+
+/* ============== RENDERERS ============== */
+function renderServices(){
+  document.getElementById('svcGrid').innerHTML = SERVICES.map(s=>`
+    <div class="svc">
+      <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="${s.p}"/></svg></div>
+      <h3>${s[LANG][0]}</h3><p>${s[LANG][1]}</p>
+    </div>`).join('');
+}
+function renderWhy(){
+  document.getElementById('whyList').innerHTML = WHY.map((w,i)=>`
+    <div class="why"><div class="n">0${i+1}</div><div><b>${w[LANG][0]}</b><p>${w[LANG][1]}</p></div></div>`).join('');
+}
+function renderReviews(){
+  document.getElementById('revGrid').innerHTML = REVIEWS.map(r=>`
+    <div class="rev"><div class="stars">${'★'.repeat(r.st)}${'☆'.repeat(5-r.st)}</div>
+    <p>“${r[LANG]}”</p><div class="who">— ${r.who} · Google</div></div>`).join('');
+}
+
+/* ============== GAUGE ANIMATION ============== */
+function animateGauge(){
+  const needle=document.getElementById('needle');
+  const calls=23, booked=17, recover=4200;
+  needle.style.transform='rotate(118deg)';
+  countTo('callsNum',calls,900,'');
+  countTo('bookNum',booked,1100,'');
+  countTo('recoverNum',recover,1300,'$');
+}
+function countTo(id,target,dur,pre){
+  const el=document.getElementById(id);let s=null;
+  function step(t){if(!s)s=t;const p=Math.min((t-s)/dur,1);
+    const val=Math.floor(p*target);
+    el.textContent=pre+(pre==='$'?val.toLocaleString():val);
+    if(p<1)requestAnimationFrame(step);}
+  requestAnimationFrame(step);
+}
+
+/* ============== RECEPTIONIST ENGINE ============== */
+const msgs=document.getElementById('msgs'), chipBox=document.getElementById('chips');
+const input=document.getElementById('chatInput'), sendBtn=document.getElementById('sendBtn');
+let stage='start', lead={veh:'',name:'',symptom:''};
+
+function tt(){return T[LANG];}
+function addMsg(text,who='bot'){
+  const b=document.createElement('div');b.className='bub '+who;b.innerHTML=text;
+  msgs.appendChild(b);msgs.scrollTop=msgs.scrollHeight;
+}
+function setChips(arr){
+  chipBox.innerHTML='';
+  (arr||[]).forEach(c=>{
+    const el=document.createElement('div');el.className='chip';el.textContent=c;
+    el.onclick=()=>handleUser(c);chipBox.appendChild(el);
+  });
+}
+function botType(text,chips){
+  const t=document.createElement('div');t.className='bub bot typing';
+  t.innerHTML='<span></span><span></span><span></span>';msgs.appendChild(t);
+  msgs.scrollTop=msgs.scrollHeight;
+  setTimeout(()=>{t.remove();addMsg(text);if(chips)setChips(chips);},700+Math.random()*500);
+}
+function startChat(){
+  msgs.innerHTML='';stage='start';lead={veh:'',name:'',symptom:''};
+  addMsg('<span class="mono" style="font-size:11px;color:var(--steel)">'+(LANG==='es'?'Llamada conectada · 0:01':'Call connected · 0:01')+'</span>','sys');
+  botType(tt().greet, tt().chips_start);
+}
+
+function handleUser(text){
+  text=text.trim(); if(!text) return;
+  addMsg(text,'me'); input.value='';
+  // auto language detect
+  if(LANG==='en' && ES_WORDS.test(text)){LANG='es';applyLang();}
+
+  const low=text.toLowerCase();
+  const wantsBook=/book|visit|appointment|schedule|agend|cita|reserv|sí|si\b|yes/i.test(low);
+  const wantsHours=/hour|open|closed|where|locat|address|horario|abierto|ubicaci|direcci|días/i.test(low);
+  const wantsQuote=/quote|price|cost|how much|cotiz|precio|cuánto|cuanto/i.test(low);
+
+  switch(stage){
+    case 'start':
+      if(wantsHours){stage='afterHours';return botType(tt().hours, tt().chips_hours);}
+      if(wantsBook){stage='vehicle';return botType(tt().askVehicle);}
+      if(wantsQuote){stage='vehicle';return botType(tt().askVehicle);}
+      // default: a problem
+      stage='vehicle';
+      if(SAFETY_WORDS.test(low)){lead.symptom=text;return botType(tt().safety);}
+      return botType(tt().askVehicle);
+    case 'afterHours':
+      if(wantsBook){stage='vehicle';return botType(tt().askVehicle);}
+      stage='vehicle';return botType(tt().askVehicle);
+    case 'vehicle':
+      lead.veh=text;
+      if(lead.symptom){stage='mileage';return botType(tt().askMileage);}
+      stage='symptom';return botType(tt().askSymptom);
+    case 'symptom':
+      lead.symptom=text;
+      if(SAFETY_WORDS.test(low)){botType(tt().safety.replace(/.*$/,LANG==='es'?'⚠️ Eso puede ser de seguridad — por favor no lo maneje, ofrecemos grúa gratis (3 mi). Lo marco urgente. ¿Cuántas millas tiene?':'⚠️ That can be a safety issue — please don\'t drive it; free tow within 3 mi. Flagging as urgent. Roughly how many miles?'));stage='mileage';return;}
+      stage='mileage';return botType(tt().askMileage);
+    case 'mileage':
+      stage='quote';return botType(tt().noQuote, tt().chips_book);
+    case 'quote':
+      if(wantsHours){return botType(tt().hours, tt().chips_book);}
+      stage='name';return botType(tt().askName);
+    case 'name':
+      lead.name=(text.match(/[A-Za-zÁÉÍÓÚñáéíóú]+/)||[''])[0];
+      stage='done';
+      return botType(tt().done(lead.name,lead.veh), tt().chips_done);
+    case 'done':
+      if(/another|otra|book|cita|reserv/i.test(low)){return startChat();}
+      return botType(tt().bye);
+    default:
+      return botType(tt().fallback, tt().chips_start);
+  }
+}
+sendBtn.onclick=()=>handleUser(input.value);
+input.addEventListener('keydown',e=>{if(e.key==='Enter')handleUser(input.value);});
+
+/* ============== BOOKING ============== */
+let bkDay=null, bkTime=null;
+function buildBooking(){
+  const sel=document.getElementById('bkSvc');
+  sel.innerHTML=SERVICES.map(s=>`<option>${s[LANG][0]}</option>`).join('')+
+    `<option>${LANG==='es'?'Otro / no estoy seguro':'Other / not sure'}</option>`;
+  // days: next 6 non-Sunday
+  const days=[];const d=new Date();
+  while(days.length<6){d.setDate(d.getDate()+1);if(d.getDay()!==0)days.push(new Date(d));}
+  const dn=LANG==='es'?['Dom','Lun','Mar','Mié','Jue','Vie','Sáb']:['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+  document.getElementById('daySlots').innerHTML=days.map((x,i)=>
+    `<div class="slot" data-day="${dn[x.getDay()]} ${x.getMonth()+1}/${x.getDate()}">${dn[x.getDay()]}<br>${x.getMonth()+1}/${x.getDate()}</div>`).join('');
+  document.getElementById('timeSlots').innerHTML=['8:00','9:30','11:00','1:00','2:30','4:00']
+    .map(t=>`<div class="slot" data-time="${t}">${t}</div>`).join('');
+  document.querySelectorAll('#daySlots .slot').forEach(s=>s.onclick=()=>{document.querySelectorAll('#daySlots .slot').forEach(x=>x.classList.remove('sel'));s.classList.add('sel');bkDay=s.dataset.day;});
+  document.querySelectorAll('#timeSlots .slot').forEach(s=>s.onclick=()=>{document.querySelectorAll('#timeSlots .slot').forEach(x=>x.classList.remove('sel'));s.classList.add('sel');bkTime=s.dataset.time;});
+}
+document.getElementById('bkSubmit').onclick=()=>{
+  const veh=document.getElementById('bkVeh').value||(LANG==='es'?'su vehículo':'your vehicle');
+  const name=document.getElementById('bkName').value;
+  const svc=document.getElementById('bkSvc').value;
+  if(!bkDay||!bkTime){alert(LANG==='es'?'Elige un día y una hora.':'Please pick a day and a time.');return;}
+  const msg=LANG==='es'
+    ?`${name?name+', t':'T'}u cita de <b>${svc}</b> para <b>${veh}</b> está agendada el <b>${bkDay} a las ${bkTime}</b>. Mike la verá en su agenda y recibirás un mensaje de confirmación.`
+    :`${name?name+', y':'Y'}our <b>${svc}</b> appointment for <b>${veh}</b> is set for <b>${bkDay} at ${bkTime}</b>. Mike will see it on his schedule and you'll get a text confirmation.`;
+  document.getElementById('bookMsg').innerHTML=msg;
+  document.getElementById('bookForm').classList.add('hide');
+  document.getElementById('bookDone').classList.remove('hide');
+};
+document.getElementById('bkReset').onclick=()=>{
+  document.getElementById('bookDone').classList.add('hide');
+  document.getElementById('bookForm').classList.remove('hide');
+  bkDay=bkTime=null;buildBooking();
+};
+
+/* ============== INIT ============== */
+document.getElementById('yr').textContent=new Date().getFullYear();
+applyLang();updateStatus();setInterval(updateStatus,60000);startChat();
+let gaugeFired=false;
+const obs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&!gaugeFired){gaugeFired=true;animateGauge();}}),{threshold:.4});
+obs.observe(document.querySelector('.gauge-card'));
+</script>
+</body>
+</html>
